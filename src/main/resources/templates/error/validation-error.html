@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Validation Error</title>
+</head>
+<body>
+<h1 th:text="${errorTitle}"></h1>
+<p th:text="${errorMessage}"></p>
+
+<ul>
+    <li th:each="err : ${fieldErrors}" th:text="${err.field + ': ' + err.defaultMessage}"></li>
+</ul>
+
+<a th:href="@{/students/new}">Go Back</a>
+</body>
+</html>

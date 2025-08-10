@@ -28,7 +28,7 @@
             <td th:text="${student.major.name}"></td>
             <td>
                 <a type="button" class="btn btn-primary" th:href="@{'/students/fix/' + ${student.studentId}}">Edit</a>
-                <a th:href="@{'/students/delete/' + ${student.studentId}}" type="button" class="btn btn-secondary" onclick="return confirm('Are you sure?')">Delete</a>
+                <a th:href="@{'/students/delete/' + ${student.studentId}}" type="button" class="btn btn-danger" onclick="return confirm('Are you sure?')">Delete</a>
             </td>
         </tr>
     </tbody>
